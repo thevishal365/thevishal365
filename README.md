@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.webp" alt="Welcome" width="100%" />
+  <img src="./assets/welcome-banner-v2.webp" alt="Welcome" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Vishal Kumar</h1>
