@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.webp" alt="Welcome" width="100%" />
+</p>
+
 <h1 align="center">Hi, I'm Vishal Kumar</h1>
 
 <p align="center">
